@@ -1,0 +1,114 @@
+{
+  "benchmark": "01-ai-coding-agents-pulse",
+  "executed_at_utc": "2026-12-08",
+  "total_calls": 7,
+  "total_cost_usd": 0.007,
+  "records_extracted": 31,
+  "calls": [
+    {
+      "step": "bm1_reddit_top",
+      "api": "reddit.specific_efb26d3e0dc0.tikhub",
+      "execution_cost": {
+        "api": "reddit.specific_efb26d3e0dc0.tikhub",
+        "calls": 1,
+        "amount": 0.001,
+        "currency": "USD",
+        "source_amount": "0.001",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5
+      }
+    },
+    {
+      "step": "bm1_reddit_new",
+      "api": "reddit.specific_efb26d3e0dc0.tikhub",
+      "execution_cost": {
+        "api": "reddit.specific_efb26d3e0dc0.tikhub",
+        "calls": 1,
+        "amount": 0.001,
+        "currency": "USD",
+        "source_amount": "0.001",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5
+      }
+    },
+    {
+      "step": "bm1_youtube",
+      "api": "youtube.search_videos.tikhub",
+      "execution_cost": {
+        "api": "youtube.search_videos.tikhub",
+        "calls": 1,
+        "amount": 0.001,
+        "currency": "USD",
+        "source_amount": "0.001",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5
+      }
+    },
+    {
+      "step": "bm1_sub_cursor_claude",
+      "api": "reddit.specific_efb26d3e0dc0.tikhub",
+      "execution_cost": {
+        "api": "reddit.specific_efb26d3e0dc0.tikhub",
+        "calls": 1,
+        "amount": 0.001,
+        "currency": "USD",
+        "source_amount": "0.001",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5
+      }
+    },
+    {
+      "step": "bm1_comments_1xyi3xo",
+      "api": "reddit.specific_8d8df404b13c.scrapecreators.v1_reddit_post_comments",
+      "execution_cost": {
+        "api": "reddit.specific_8d8df404b13c.scrapecreators.v1_reddit_post_comments",
+        "calls": 1,
+        "amount": 0.001,
+        "currency": "USD",
+        "source_amount": "0.001",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5
+      }
+    },
+    {
+      "step": "bm1_comments_1y602ud",
+      "api": "reddit.specific_8d8df404b13c.scrapecreators.v1_reddit_post_comments",
+      "execution_cost": {
+        "api": "reddit.specific_8d8df404b13c.scrapecreators.v1_reddit_post_comments",
+        "calls": 1,
+        "amount": 0.001,
+        "currency": "USD",
+        "source_amount": "0.001",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5
+      }
+    },
+    {
+      "step": "bm1_comments_1xut7fx",
+      "api": "reddit.specific_8d8df404b13c.scrapecreators.v1_reddit_post_comments",
+      "execution_cost": {
+        "api": "reddit.specific_8d8df404b13c.scrapecreators.v1_reddit_post_comments",
+        "calls": 1,
+        "amount": 0.001,
+        "currency": "USD",
+        "source_amount": "0.001",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5
+      }
+    }
+  ]
+}

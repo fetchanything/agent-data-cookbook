@@ -1,0 +1,121 @@
+{
+  "benchmark": "02-seo-and-brand-audit",
+  "executed_at_utc": "2026-12-08",
+  "total_calls": 6,
+  "total_cost_usd": 0.0678,
+  "seo_gap_rows_extracted": 35,
+  "brand_social_rows_extracted": 30,
+  "calls": [
+    {
+      "step": "bm2_seo_linear",
+      "api": "business.search.ranked_keywords.dataforseo",
+      "execution_cost": {
+        "api": "business.search.ranked_keywords.dataforseo",
+        "calls": 1,
+        "amount": 0.0216,
+        "currency": "USD",
+        "source_amount": "0.0216",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5,
+        "billing_mode": "request_plus_results",
+        "per_result": "0.00012",
+        "request_amount": "0.012",
+        "quantities": {
+          "requests": 1,
+          "results": 80
+        }
+      }
+    },
+    {
+      "step": "bm2_seo_shortcut",
+      "api": "business.search.ranked_keywords.dataforseo",
+      "execution_cost": {
+        "api": "business.search.ranked_keywords.dataforseo",
+        "calls": 1,
+        "amount": 0.0216,
+        "currency": "USD",
+        "source_amount": "0.0216",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5,
+        "billing_mode": "request_plus_results",
+        "per_result": "0.00012",
+        "request_amount": "0.012",
+        "quantities": {
+          "requests": 1,
+          "results": 80
+        }
+      }
+    },
+    {
+      "step": "bm2_seo_plane",
+      "api": "business.search.ranked_keywords.dataforseo",
+      "execution_cost": {
+        "api": "business.search.ranked_keywords.dataforseo",
+        "calls": 1,
+        "amount": 0.0216,
+        "currency": "USD",
+        "source_amount": "0.0216",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5,
+        "billing_mode": "request_plus_results",
+        "per_result": "0.00012",
+        "request_amount": "0.012",
+        "quantities": {
+          "requests": 1,
+          "results": 80
+        }
+      }
+    },
+    {
+      "step": "bm2_social_tiktok",
+      "api": "tiktok.search_videos.scrapecreators",
+      "execution_cost": {
+        "api": "tiktok.search_videos.scrapecreators",
+        "calls": 1,
+        "amount": 0.001,
+        "currency": "USD",
+        "source_amount": "0.001",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5
+      }
+    },
+    {
+      "step": "bm2_social_reddit",
+      "api": "reddit.specific_efb26d3e0dc0.tikhub",
+      "execution_cost": {
+        "api": "reddit.specific_efb26d3e0dc0.tikhub",
+        "calls": 1,
+        "amount": 0.001,
+        "currency": "USD",
+        "source_amount": "0.001",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5
+      }
+    },
+    {
+      "step": "bm2_social_youtube",
+      "api": "youtube.search_videos.tikhub",
+      "execution_cost": {
+        "api": "youtube.search_videos.tikhub",
+        "calls": 1,
+        "amount": 0.001,
+        "currency": "USD",
+        "source_amount": "0.001",
+        "source_currency": "USD",
+        "fx_units_per_usd": "1",
+        "fx_date": "2026-11-02",
+        "version": 5
+      }
+    }
+  ]
+}
