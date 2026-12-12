@@ -1,93 +1,79 @@
-# Agent Data Cookbook — Pay-Per-Call External Data Recipes for Claude Code, Cursor & Codex
+# Agent Data Cookbook — Real-World Workflows Across 1,000+ Live APIs (For Pennies Per Run)
 
-> **Target GitHub Repository**: `https://github.com/fetchanything/agent-data-cookbook` (publish via `fetchanything-team`)
-> **Powered by**: [FetchAnything](https://fetchanything.dev) · [MCP Server (`fetchanything-mcp`)](https://github.com/fetchanything/fetchanything-mcp) · [Drop-in `SKILL.md`](https://api.fetchanything.dev/skills/query-api/en/SKILL.md)
+Copy-paste workflows, raw CSV outputs, and verified penny-scale cost receipts for **Claude Code, Cursor, Codex, and Windsurf** across **70+ external data platforms**—covering **social media, Google SERP/SEO, e-commerce, B2B company & email intelligence, stocks/FX, and blockchain/DeFi** without `$49–$129/month` subscriptions.
 
-Reproducible, penny-scale external data workflows for AI coding agents—with **real CSV outputs**, **exact metered USD cost receipts**, and **copy-paste prompts** that work without `$49–$129/month` data subscriptions.
+Powered by **[FetchAnything](https://fetchanything.dev)** — one API key, free capability discovery, per-call pricing from **`$0.001/call`**, and **$1.00 free welcome credit** on first Google sign-in.
 
 ---
 
-## 30-Second Setup ($1.00 Free Welcome Credit Included)
+## Verified Benchmark Runs in This Repo (Raw CSVs + Metered Receipts)
 
-1. **Authorize your machine** (opens browser sign-in, credits **$1.00 USD** on first Google login, and writes `~/.opentool/token.env` with `0600` permissions):
+| Workflow Executed | Output Delivered | Verified Total Cost | Raw CSV & Script |
+| :--- | :--- | :---: | :--- |
+| **1. Competitor Google US Keyword-Gap Audit (`linear.app` vs. `plane.so` & `shortcut.com`) + 30-Day Consumer Sentiment on `Owala` across TikTok, Reddit & YouTube** | `35` US Google Top-10 keyword gaps (with monthly volume, CPC & URLs) + `30` cross-platform reviews & brand-switch posts | **`$0.0678 USD`** *(6 calls total)* | [`benchmarks/02-seo-and-brand-audit`](./benchmarks/02-seo-and-brand-audit/) |
+| **2. 30-Day Developer Feedback & Churn Triggers on `Claude Code vs. Cursor` across Reddit and YouTube** | `31` Reddit threads & YouTube reviews + `3` full comment-tree analyses with verbatim quotes | **`$0.0070 USD`** *(7 calls total)* | [`benchmarks/01-ai-coding-agents-pulse`](./benchmarks/01-ai-coding-agents-pulse/) |
+
+---
+
+## What You Can Run Across All 5 Data Domains
+
+Your agent isn't limited to the examples below—it dynamically discovers schemas across **1,000+ documented capabilities on 70+ global and regional platforms** ([search full catalog →](https://fetchanything.dev/catalog)).
+
+### 1. Social Media, Video & Creator Intelligence
+*(TikTok, Reddit, YouTube, X / Twitter, Instagram, LinkedIn, Threads, Bluesky, Facebook, Pinterest, Douyin, Xiaohongshu, Bilibili, etc.)*
+- **30-day cross-platform product complaints & switches (`$0.003 – $0.035`)** — [Open template →](https://fetchanything.dev/tasks/social-monitoring)
+  > *"Check what users on TikTok, Reddit, and YouTube praised and complained about [BRAND_OR_PRODUCT] over the past 30 days, with representative dated quotes and links."*
+- **Vet TikTok creators for audience fit & fake engagement before paying (`~$0.16`)** — [Open template →](https://fetchanything.dev/tasks/creator-vetting)
+- **Find active Reddit shoppers asking what to buy right now (`~$0.007`)** — [Open template →](https://fetchanything.dev/tasks/public-demand-prospecting)
+
+### 2. Search, SEO, AI Visibility (GEO) & Ad Spy
+*(Google SERP, DataForSEO Ranked Keywords & Backlinks, Google Maps, Google Trends, Meta/Google/TikTok Ads, AI Search Visibility)*
+- **Google US competitor Top-10 keyword gaps (`$0.065 – $0.18`)** — [Open template →](https://fetchanything.dev/tasks/seo-research)
+  > *"Compare [YOUR_DOMAIN] against [COMPETITOR_1] and [COMPETITOR_2] in US Google organic search to uncover high-intent non-branded keywords where they rank Top 10 and I don't."*
+- **Check whether AI search recommends your brand & which URLs it cites (`~$0.06`)** — [Open template →](https://fetchanything.dev/tasks/geo-research)
+- **Reverse-engineer a competitor's longest-running Meta, Google & TikTok ads (`$0.007 – $0.02`)** — [Open template →](https://fetchanything.dev/tasks/cross-channel-ad-spy)
+- **Find sites linking to two competitors but missing you (`~$0.12`)** — [Open template →](https://fetchanything.dev/tasks/backlink-gap-outreach)
+
+### 3. E-Commerce & Marketplace Research
+*(Amazon Products, Reviews & ASIN Keyword Rankings, TikTok Shop, Google Shopping)*
+- **Mine Amazon US 1–3 star reviews to spot product defects (`~$0.07`)** — [Open template →](https://fetchanything.dev/tasks/amazon-review-opportunities)
+- **Uncover high-volume Amazon US keywords rival ASINs rank for (`~$0.06`)** — [Open template →](https://fetchanything.dev/tasks/amazon-keyword-gap)
+- **Pick winning products to sell or promote on TikTok Shop US (`~$0.014`)** — [Open template →](https://fetchanything.dev/tasks/tiktok-shop)
+
+### 4. B2B Company, Technographic & Verified Email Enrichment
+*(Hunter Email Finder & Verifier, Company/People Search, Hiring Signals, Local Google Maps Businesses)*
+- **Turn company domains into decision-makers & verified work emails (`~$0.12`)** — [Open template →](https://fetchanything.dev/tasks/lead-enrichment)
+- **Turn people engaging with a competitor's LinkedIn posts into verified leads (`~$0.16`)** — [Open template →](https://fetchanything.dev/tasks/linkedin-engager-outbound)
+- **Catch US companies hiring for a specific bottleneck right now (`~$0.19`)** — [Open template →](https://fetchanything.dev/tasks/hiring-signal-prospecting)
+
+### 5. Financial Markets, Equities & Blockchain / DeFi
+*(Alpha Vantage Equities & FX, DeFiLlama Protocol TVL / Fees / DEX Volumes / Yields / Stablecoins, Multi-Chain JSON-RPC via dRPC)*
+- **Protocol & yield intelligence (`Free – $0.005`)** — [Browse finance & DeFi APIs →](https://fetchanything.dev/catalog)
+  > *"Compare current TVL, 30-day protocol revenue/fees, and stablecoin pool yields across leading DeFi protocols, or pull historical stock/FX series and export a clean CSV."*
+
+👉 **Browse all 22 ready-to-run task templates**: **[fetchanything.dev/tasks](https://fetchanything.dev/tasks)**
+
+---
+
+## 30-Second Setup ($1.00 Free Credit Included)
+
+1. **Authorize your terminal in one line** (opens browser sign-in, credits **$1.00 USD** on first Google login, writes `~/.opentool/token.env`):
    ```bash
    curl -fsSL https://fetchanything.dev/setup.sh | sh
    ```
-2. **Connect your agent**:
-   - **Claude Code / Codex (Zero-Install Skill)**: Paste `https://api.fetchanything.dev/skills/query-api/en/SKILL.md`
-   - **Claude Code / Cursor / Windsurf (MCP Server)**:
+2. **Connect your AI agent**:
+   - **Zero-Install Skill** (Claude Code, Codex, or any HTTP-capable agent): Paste `https://api.fetchanything.dev/skills/query-api/en/SKILL.md`
+   - **MCP Server** (Claude Code, Cursor, Claude Desktop, Windsurf):
      ```bash
      claude mcp add fetchanything -- npx -y fetchanything-mcp
      ```
-
-Discovery (`POST /v1/capabilities/discover`) is **always free**. Your agent quotes expected call counts and USD cost before calling `POST /v1/capabilities/execute`, and explicit upstream errors are never billed.
-
----
-
-## Verified Benchmark Datasets Included in This Repo
-
-| Benchmark | Platforms & Upstream Providers | Calls | Verified Total Cost | Dataset & Script |
-| :--- | :--- | :---: | :---: | :--- |
-| **01. Claude Code vs. Cursor 30-Day Developer Pulse** (`31` threads/videos + `3` comment trees) | Reddit & YouTube (`TikHub`, `ScrapeCreators`) | `7` | **`$0.0070 USD`** | [`benchmarks/01-ai-coding-agents-pulse`](./benchmarks/01-ai-coding-agents-pulse/) |
-| **02. US Google Competitor Keyword Gap (`linear.app` vs `plane.so` & `shortcut.com`) + Owala 3-Platform Brand Audit** (`65` total rows) | Google US Ranked Keywords (`DataForSEO`), TikTok (`ScrapeCreators`), Reddit & YouTube (`TikHub`) | `6` | **`$0.0678 USD`** | [`benchmarks/02-seo-and-brand-audit`](./benchmarks/02-seo-and-brand-audit/) |
+     *(MCP repository: [github.com/fetchanything/fetchanything-mcp](https://github.com/fetchanything/fetchanything-mcp))*
 
 ---
 
-## 5 Copy-Paste Agent Recipes (Under $0.20 Per Run)
+## Links
 
-### Recipe 1: Cross-Platform Brand Praise, Complaints & Competitor Switches (`~$0.003 – $0.035`)
-- **Live Interactive Template**: [fetchanything.dev/tasks/social-monitoring](https://fetchanything.dev/tasks/social-monitoring)
-- **Typical APIs Discovered**: `tiktok.search_videos.scrapecreators` (`$0.001`), `reddit.specific_efb26d3e0dc0.tikhub` (`$0.001`), `youtube.search_videos.tikhub` (`$0.001`)
-- **Prompt**:
-  ```text
-  Using https://api.fetchanything.dev/skills/query-api/en/SKILL.md:
-  Check what users on TikTok, Reddit, and YouTube said about [BRAND_OR_PRODUCT] over the past 30 days.
-  Quote the estimated API cost first. After confirmation, summarize top praise, recurring complaints, and competitor switches with dated user quotes, links, and a downloadable CSV.
-  ```
-
-### Recipe 2: US Google Organic Competitor Keyword-Gap Audit (`~$0.065 – $0.18`)
-- **Live Interactive Template**: [fetchanything.dev/tasks/seo-research](https://fetchanything.dev/tasks/seo-research)
-- **Typical APIs Discovered**: `business.search.ranked_keywords.dataforseo` (`$0.012/req + $0.00012/row`), `business.search.organic`
-- **Prompt**:
-  ```text
-  Using https://api.fetchanything.dev/skills/query-api/en/SKILL.md:
-  My website is [YOUR_DOMAIN]. Compare it against [COMPETITOR_1] and [COMPETITOR_2] in US Google organic search to uncover high-intent, non-branded keywords where a competitor ranks in the Top 10 and my site does not.
-  Quote expected API cost before executing, then sort gaps by US monthly search volume and export a CSV with keyword, volume, CPC, competitor rank, and ranking URL.
-  ```
-
-### Recipe 3: B2B Domain Decision-Maker & Verified Work Email Enrichment (`~$0.12`)
-- **Live Interactive Template**: [fetchanything.dev/tasks/lead-enrichment](https://fetchanything.dev/tasks/lead-enrichment)
-- **Typical APIs Discovered**: `Hunter` domain/email lookup & verification + company/people search (`Apify` / `SerpApi`)
-- **Prompt**:
-  ```text
-  Using https://api.fetchanything.dev/skills/query-api/en/SKILL.md:
-  Enrich this list of companies: linear.app, resend.com, posthog.com.
-  For each domain, summarize what the company sells, find the best contact in head of growth or marketing, and return verified work emails separately from unverified patterns. Quote estimated API cost before running.
-  ```
-
-### Recipe 4: Amazon US Review Gap & Product Defect Mining (`~$0.07`)
-- **Live Interactive Template**: [fetchanything.dev/tasks/amazon-review-opportunities](https://fetchanything.dev/tasks/amazon-review-opportunities)
-- **Typical APIs Discovered**: `ecommerce.amazon.search`, `ecommerce.amazon.detail`, `ecommerce.amazon.reviews` (`Rainforest API` / `Apify`)
-- **Prompt**:
-  ```text
-  Using https://api.fetchanything.dev/skills/query-api/en/SKILL.md:
-  Analyze top Amazon US products in [PRODUCT_CATEGORY] and mine recent 1-to-3 star verified buyer reviews to identify recurring hardware, packaging, or usability defects that a new entrant could fix. Quote API cost first and output a cited CSV.
-  ```
-
-### Recipe 5: Generative Search (GEO) Brand Recommendation & Citation Audit (`~$0.06`)
-- **Live Interactive Template**: [fetchanything.dev/tasks/geo-research](https://fetchanything.dev/tasks/geo-research)
-- **Typical APIs Discovered**: `business.search.geo` (`DataForSEO` AI search visibility), `business.search.organic`
-- **Prompt**:
-  ```text
-  Using https://api.fetchanything.dev/skills/query-api/en/SKILL.md:
-  Check whether AI search engines recommend [BRAND] for [BUYER_USE_CASE] (for example, "best insulated water bottle for commuting"), which competing brands appear alongside it, and which third-party URLs are cited most often. Quote API cost before executing.
-  ```
-
----
-
-## Full Catalog & Documentation
-
-- **22 Interactive Agent Tasks**: [fetchanything.dev/tasks](https://fetchanything.dev/tasks)
-- **API Schema & Per-Call USD Pricing Directory**: [fetchanything.dev/catalog](https://fetchanything.dev/catalog)
-- **LLM & Crawler Index**: [fetchanything.dev/llms.txt](https://fetchanything.dev/llms.txt)
+- **22 Interactive Agent Workflows**: [fetchanything.dev/tasks](https://fetchanything.dev/tasks)
+- **1,000+ API Schema & Per-Call Price Directory**: [fetchanything.dev/catalog](https://fetchanything.dev/catalog)
+- **Pricing & Prepaid Billing**: [fetchanything.dev/pricing](https://fetchanything.dev/pricing)
 - **License**: MIT
