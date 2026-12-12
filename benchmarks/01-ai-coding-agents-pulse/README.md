@@ -50,7 +50,7 @@ Using FetchAnything's unified `discover` → `execute` API (`https://api.fetchan
 - Across both Reddit (`r/ClaudeAI`) and YouTube (`Cursor Engineer's Fastest Growing Repo Is The Best Claude Code System`, `59,285` views; `Codex vs Claude Code in 2026 - Honest Comparison`, `49,031` views), the fastest-spreading posts are **drop-in Skills, sandboxes, and cross-agent coordination tools**:
   - [*I can run 50 sandboxed Linux desktops at once on my 24 GB MacBook so Claude can use computers in parallel*](https://www.reddit.com/r/ClaudeAI/comments/1y7gwr0/i_can_run_50_sandboxed_linux_desktops_at_once_on/) (score `633`)
   - [*I built a free, local chat room so Claude Code can coordinate with Codex, Gemini, and Cursor*](https://www.reddit.com/r/ClaudeAI/comments/1yez16v/i_built_a_free_local_chat_room_so_claude_code_can/) (score `542`)
-  - [*Heads up: Claude Code's "don't ask again" has been leaking secrets into public repos*](https://www.reddit.com/r/ClaudeAI/comments/1xtx4ik/heads_up_claude_codes_dont_ask_again_has_been/) (score `419` — strong reminder to store tokens in `~/.opentool/token.env` outside git working trees!).
+  - [*Heads up: Claude Code's "don't ask again" has been leaking secrets into public repos*](https://www.reddit.com/r/ClaudeAI/comments/1xtx4ik/heads_up_claude_codes_dont_ask_again_has_been/) (score `419` — strong reminder to store tokens in `~/.fetchanything/token.env` outside git working trees!).
 
 ---
 

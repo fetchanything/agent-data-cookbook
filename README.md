@@ -72,7 +72,7 @@ Your agent isn't limited to the examples below—it dynamically discovers schema
 
 ## Optional: Install Once via MCP
 
-If you run external data workflows daily and don't want to paste the Skill URL each time, add the MCP server once (**no pre-setup command or hardcoded key needed** — on your first query it automatically generates a browser sign-in link and saves `~/.opentool/token.env`):
+If you run external data workflows daily and don't want to paste the Skill URL each time, add the MCP server once (**no pre-setup command or hardcoded key needed** — on your first query it automatically generates a browser sign-in link and saves `~/.fetchanything/token.env`):
 
 - **Claude Code**:
   ```bash
