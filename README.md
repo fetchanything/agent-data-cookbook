@@ -6,6 +6,21 @@ Powered by **[FetchAnything](https://fetchanything.dev)** — one API key, free 
 
 ---
 
+## Quick Start (Just Paste & Run — No Pre-Setup Required)
+
+Copy and paste **this single prompt** (Skill URL + your task) straight into **Claude Code, Codex, Cursor**, or any agent with shell/web access:
+
+```text
+Use https://api.fetchanything.dev/skills/query-api/en/SKILL.md to check what users on TikTok, Reddit, and YouTube praised and complained about Owala water bottles over the past 30 days.
+```
+
+1. **First time?** No terminal setup needed—your agent automatically asks to connect FetchAnything and gives you a one-click browser **Authorize** link (**$1.00 free credit** added on first Google sign-in, no card required).
+2. **Transparent USD quote**: Your agent discovers the needed APIs for free, quotes the exact cost (e.g., `~$0.003`), and waits for your confirmation before executing.
+
+*(Prefer a permanent MCP server so you never have to paste the Skill URL again? See [Optional: Install Once via MCP](#optional-install-once-via-mcp) below.)*
+
+---
+
 ## Verified Benchmark Runs in This Repo (Raw CSVs + Metered Receipts)
 
 | Workflow Executed | Output Delivered | Verified Total Cost | Raw CSV & Script |
@@ -55,19 +70,26 @@ Your agent isn't limited to the examples below—it dynamically discovers schema
 
 ---
 
-## 30-Second Setup ($1.00 Free Credit Included)
+## Optional: Install Once via MCP
 
-1. **Authorize your terminal in one line** (opens browser sign-in, credits **$1.00 USD** on first Google login, writes `~/.opentool/token.env`):
-   ```bash
-   curl -fsSL https://fetchanything.dev/setup.sh | sh
-   ```
-2. **Connect your AI agent**:
-   - **Zero-Install Skill** (Claude Code, Codex, or any HTTP-capable agent): Paste `https://api.fetchanything.dev/skills/query-api/en/SKILL.md`
-   - **MCP Server** (Claude Code, Cursor, Claude Desktop, Windsurf):
-     ```bash
-     claude mcp add fetchanything -- npx -y fetchanything-mcp
-     ```
-     *(MCP repository: [github.com/fetchanything/fetchanything-mcp](https://github.com/fetchanything/fetchanything-mcp))*
+If you run external data workflows daily and don't want to paste the Skill URL each time, add the MCP server once (**no pre-setup command or hardcoded key needed** — on your first query it automatically generates a browser sign-in link and saves `~/.opentool/token.env`):
+
+- **Claude Code**:
+  ```bash
+  claude mcp add fetchanything -- npx -y fetchanything-mcp
+  ```
+- **Cursor (`~/.cursor/mcp.json`) / Claude Desktop / Windsurf**:
+  ```json
+  {
+    "mcpServers": {
+      "fetchanything": {
+        "command": "npx",
+        "args": ["-y", "fetchanything-mcp"]
+      }
+    }
+  }
+  ```
+  *(Headless/SSH manual setup is also supported via `curl -fsSL https://fetchanything.dev/setup.sh | sh`. Full MCP docs: [github.com/fetchanything/fetchanything-mcp](https://github.com/fetchanything/fetchanything-mcp))*
 
 ---
 
