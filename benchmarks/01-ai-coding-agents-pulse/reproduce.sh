@@ -21,7 +21,7 @@ curl --silent --show-error --fail-with-body \
   "${API_BASE}/v1/capabilities/discover" \
   -H "Authorization: Bearer ${FETCHANYTHING_TOKEN}" \
   -H "Content-Type: application/json" \
-  --data-binary '{"query":"Search recent Reddit posts and YouTube videos comparing Claude Code and Cursor pricing, limits, and developer switching reasons.","user_query":"Compare what developers on Reddit and YouTube said about Claude Code vs Cursor over the past 30 days."}' \
+  --data-binary '{"query":"Search recent Reddit posts and YouTube videos comparing Claude Code and Cursor pricing, limits, and developer switching reasons."}' \
   | python3 -m json.tool | head -n 35
 
 echo "2/3 Executing Reddit 30-day search ($0.001 USD)..."
