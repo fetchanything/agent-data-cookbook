@@ -11,7 +11,7 @@ Powered by **[FetchAnything](https://fetchanything.dev)** — one API key, free 
 Copy and paste **this single prompt** (Skill URL + your task) straight into **Claude Code, Codex, Cursor**, or any agent with shell/web access:
 
 ```text
-Use https://api.fetchanything.dev/skills/query-api/en/SKILL.md to check what users on TikTok, Reddit, and YouTube praised and complained about Owala water bottles over the past 30 days.
+Fetch (curl if available) and follow https://api.fetchanything.dev/skills/query-api/en/SKILL.md to check what users on TikTok, Reddit, and YouTube praised and complained about Owala water bottles over the past 30 days.
 ```
 
 1. **First time?** No terminal setup needed—your agent automatically asks to connect FetchAnything and gives you a one-click browser **Authorize** link (**$1.00 free credit** added on first Google sign-in, no card required).
