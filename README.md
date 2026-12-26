@@ -14,7 +14,7 @@ Copy and paste **this single prompt** (Skill URL + your task) straight into **Cl
 Fetch (curl if available) and follow https://api.fetchanything.dev/skills/query-api/en/SKILL.md to check what users on TikTok, Reddit, and YouTube praised and complained about Owala water bottles over the past 30 days.
 ```
 
-1. **First time?** Your agent offers a one-line setup (`curl -fsSL https://fetchanything.dev/setup.sh | sh` — [audit open-source `setup.sh`](https://github.com/fetchanything/skills/blob/main/setup.sh)) that opens a one-click browser **Authorize** link (**$1.00 free credit** added on first Google sign-in, no card required) and writes only `~/.fetchanything/token.env`. *(No local agent yet? Test live calls directly in your browser at **[fetchanything.dev/playground](https://fetchanything.dev/playground)**.)*
+1. **First time?** Your agent offers a one-line setup (`npx -y fetchanything-mcp@latest setup` — 0 dependencies, [Sigstore SLSA v1 Provenance verified on npm](https://www.npmjs.com/package/fetchanything-mcp)) that opens a one-click browser **Authorize** link (**$1.00 free credit** added on first Google sign-in, no card required) and writes only `~/.fetchanything/token.env`. *(No local agent yet? Test live calls directly in your browser at **[fetchanything.dev/playground](https://fetchanything.dev/playground)**.)*
 2. **Transparent USD quote**: Your agent discovers the needed APIs for free, quotes the exact cost (e.g., `~$0.003`), and waits for your confirmation before executing.
 
 *(Prefer a permanent MCP server so you never have to paste the Skill URL again? See [Optional: Install Once via MCP](#optional-install-once-via-mcp) below.)*
@@ -89,7 +89,7 @@ If you run external data workflows daily and don't want to paste the Skill URL e
     }
   }
   ```
-  *(Headless/SSH manual setup is also supported via `curl -fsSL https://fetchanything.dev/setup.sh | sh` — [open-source `setup.sh`](https://github.com/fetchanything/skills/blob/main/setup.sh) — or zero-script dashboard key creation at [fetchanything.dev/account?tab=keys](https://fetchanything.dev/account?tab=keys). Full MCP docs: [github.com/fetchanything/fetchanything-mcp](https://github.com/fetchanything/fetchanything-mcp) · 23 drop-in Agent Skills: [github.com/fetchanything/skills](https://github.com/fetchanything/skills))*
+  *(Headless/SSH pre-authorization is also supported via `npx -y fetchanything-mcp@latest setup` or zero-package dashboard key creation at [fetchanything.dev/account?tab=keys](https://fetchanything.dev/account?tab=keys). Full MCP docs: [github.com/fetchanything/fetchanything-mcp](https://github.com/fetchanything/fetchanything-mcp) · 23 drop-in Agent Skills: [github.com/fetchanything/skills](https://github.com/fetchanything/skills))*
 
 ---
 
