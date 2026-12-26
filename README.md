@@ -11,7 +11,7 @@ Powered by **[FetchAnything](https://fetchanything.dev)** — one API key, free 
 Copy and paste **this single prompt** (Skill URL + your task) straight into **Claude Code, Codex, Cursor**, or any agent with shell/web access:
 
 ```text
-Fetch (curl if available) and follow https://api.fetchanything.dev/skills/query-api/en/SKILL.md to check what users on TikTok, Reddit, and YouTube praised and complained about Owala water bottles over the past 30 days.
+Fetch (curl if available) and follow https://raw.githubusercontent.com/fetchanything/skills/main/skills/query-api/SKILL.md to check what users on TikTok, Reddit, and YouTube praised and complained about Owala water bottles over the past 30 days.
 ```
 
 1. **First time?** Your agent offers a one-line setup (`npx -y fetchanything-mcp@latest setup` — 0 dependencies, [Sigstore SLSA v1 Provenance verified on npm](https://www.npmjs.com/package/fetchanything-mcp)) that opens a one-click browser **Authorize** link (**$1.00 free credit** added on first Google sign-in, no card required) and writes only `~/.fetchanything/token.env`. *(No local agent yet? Test live calls directly in your browser at **[fetchanything.dev/playground](https://fetchanything.dev/playground)**.)*
