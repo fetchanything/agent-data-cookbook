@@ -1,6 +1,6 @@
 # Agent Data Cookbook — Real-World Workflows Across 1,000+ Live APIs (For Pennies Per Run)
 
-Copy-paste workflows, raw CSV outputs, and verified penny-scale cost receipts for **Claude Code, Cursor, Codex, and Windsurf** across **70+ external data platforms**—covering **social media, Google SERP/SEO, e-commerce, B2B company & email intelligence, stocks/FX, and blockchain/DeFi** without `$49–$129/month` subscriptions.
+Copy-paste workflows, raw CSV outputs, and verified penny-scale cost receipts for **Claude Code, Cursor, Codex, Windsurf, or any AI agent** across **70+ external data platforms**—covering **social media, Google SERP/SEO, e-commerce, B2B company & email intelligence, stocks/FX, and blockchain/DeFi** without `$49–$129/month` subscriptions.
 
 Powered by **[FetchAnything](https://fetchanything.dev)** — one API key, free capability discovery, per-call pricing from **`$0.001/call`**, and **$1.00 free welcome credit** on first Google sign-in.
 
