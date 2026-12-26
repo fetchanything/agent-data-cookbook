@@ -56,11 +56,11 @@ Using FetchAnything's unified `discover` → `execute` API (`https://api.fetchan
 
 ## How to Run This Yourself
 
-1. **Configure your local token (includes $1.00 free credit on first Google sign-in)**:
+1. **Configure your local token (0 dependencies, Sigstore Provenance verified; includes $1.00 free credit on first Google sign-in)**:
    ```bash
-   curl -fsSL https://fetchanything.dev/setup.sh | sh
+   npx -y fetchanything-mcp@latest setup
    ```
-2. **Run the reproduction script** (or paste `https://api.fetchanything.dev/skills/query-api/en/SKILL.md` into Claude Code / Codex / Cursor and ask in plain English):
+2. **Run the reproduction script** (or paste `https://raw.githubusercontent.com/fetchanything/skills/main/skills/query-api/SKILL.md` into Claude Code / Codex / Cursor and ask in plain English):
    ```bash
    bash reproduce.sh
    ```

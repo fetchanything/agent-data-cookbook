@@ -10,7 +10,7 @@ if [[ -f "${HOME}/.fetchanything/token.env" ]]; then
 fi
 
 if [[ -z "${FETCHANYTHING_TOKEN:-}" ]]; then
-  echo "Missing FETCHANYTHING_TOKEN. Run: curl -fsSL https://fetchanything.dev/setup.sh | sh" >&2
+  echo "Missing FETCHANYTHING_TOKEN. Run: npx -y fetchanything-mcp@latest setup" >&2
   exit 1
 fi
 
